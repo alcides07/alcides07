@@ -83,44 +83,44 @@
 🕑︎ Fuso horário: America/Fortaleza
 
 💬 Linguagens de programação: 
-Other                    8 hrs 31 mins       ██████████████░░░░░░░░░░░   54.63 % 
-SQL                      3 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
-JSON                     1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
-C#                       1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-Vue                      41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+Other                    6 hrs 41 mins       ██████████████░░░░░░░░░░░   55.04 % 
+SQL                      2 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+JSON                     1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+C#                       45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
+Vue                      35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.89 % 
 
 🔥 Editores: 
-VS Code                  9 hrs 34 mins       ███████████████░░░░░░░░░░   61.37 % 
-Codex Vscode             6 hrs 1 min         ██████████░░░░░░░░░░░░░░░   38.63 % 
+VS Code                  7 hrs 2 mins        ██████████████░░░░░░░░░░░   57.91 % 
+Codex Vscode             5 hrs 7 mins        ███████████░░░░░░░░░░░░░░   42.09 % 
 
 💻 Sistema operacional: 
-Windows                  15 hrs 36 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 3 mins (77.24%)
+⏱ AI Coding Time: 8 hrs 57 mins (73.61%)
 
-✍️ 688 lines written by AI, 940 lines written by hand (42.26% AI-written)
+✍️ 226 lines written by AI, 938 lines written by hand (19.42% AI-written)
 
-🔤 2,934,715 Input Tokens, 314,300 Output Tokens
+🔤 2,577,666 Input Tokens, 257,231 Output Tokens
 
-💵 $24.31 Estimated AI Cost This Week
+💵 $16.00 Estimated AI Cost This Week
 
-🧠 41 AI Sessions, 192 AI Prompts
+🧠 31 AI Sessions, 151 AI Prompts
 
-GPT                      784 lines           █████████████████████████   100.00 % 
+GPT                      268 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 42.26% of written lines came from AI
-📝 Concise Prompter — average 320 characters per prompt
+🧑‍💻 Mostly Hands-On — 19.42% of written lines came from AI
+📝 Concise Prompter — average 290 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 70.81% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 87.09% of changed lines were hand-edited
 ```
 
 
- Last Updated on 26/12/2026 00:42:36 UTC
+ Last Updated on 27/12/2026 00:11:39 UTC
 <!--END_SECTION:waka-->
 
 <hr>
